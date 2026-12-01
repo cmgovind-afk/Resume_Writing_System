@@ -1,0 +1,16 @@
+Head of Customer Analytics
+Wingtip Home (sample job ad, invented for the worked example)
+
+Wingtip Home is a homeware retailer with 250 shops across the country. We are investing in a customer analytics programme to understand behaviour across shops and online, and we want a leader to shape it.
+
+The role
+- Lead our customer analytics programme and prioritise work with marketing, trading and finance
+- Build customer segmentation and lifetime value models that inform our loyalty scheme
+- Organise reporting so every team works from the same definitions, from head office to the distribution centre
+- Optimise promotional spend using test-and-learn analysis
+- Develop and coach a team of analysts
+
+About you
+- Experience leading analytics in retail or consumer businesses
+- Strong customer segmentation, forecasting and Power BI skills
+- A collaborative style and a clear focus on the behaviour of customers

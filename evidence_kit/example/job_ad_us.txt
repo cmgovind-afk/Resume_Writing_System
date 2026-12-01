@@ -1,0 +1,18 @@
+Director of Analytics and Insights
+Tailspin Outdoor (sample job ad, invented for the worked example)
+
+Tailspin Outdoor sells camping and hiking gear through 400 stores and a fast-growing online shop. We are bringing both channels onto one view of the customer and need a leader to build the analytics organization around it.
+
+What you will do
+- Own the analytics roadmap and prioritize work with merchandising, ecommerce and finance leaders
+- Lead customer segmentation and loyalty analytics that shape our offers and personalization
+- Improve demand forecasting and pricing decisions across stores and online
+- Grow self-service reporting in Power BI so teams can answer their own questions
+- Lead and coach a team of analysts and analytics engineers
+- Explore how generative AI can help colleagues use data with confidence
+
+What you bring
+- 10+ years in analytics, with several years leading teams
+- Retail or consumer experience and a track record of measurable commercial impact
+- Strong SQL and Power BI; comfort with forecasting and pricing analysis
+- The ability to standardize metric definitions and build trust in numbers across the organization

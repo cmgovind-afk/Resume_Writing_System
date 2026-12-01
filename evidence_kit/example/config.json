@@ -1,0 +1,49 @@
+{
+  "name": "John Doe",
+  "file_prefix": "JohnDoe",
+  "contact": {
+    "location": "House No 123, ABC Way, City Name, Country",
+    "phone": "+00 0000 0000",
+    "email": "john.doe@example.com",
+    "linkedin": "linkedin.com/in/johndoe"
+  },
+  "career_start": "2012-09",
+  "template": "resume_v3.docx",
+  "roles": [
+    {"id": "r1", "title": "Head of Analytics and Insights", "company": "Northwind Retail Group",
+     "location": "City Name, Country", "start": "April 2021", "end": "Present"},
+    {"id": "r2", "title": "Analytics Manager", "company": "Northwind Retail Group",
+     "location": "City Name, Country", "start": "January 2018", "end": "March 2021"},
+    {"id": "r3", "title": "Senior Data Analyst", "company": "Contoso Insurance",
+     "location": "City Name, Country", "start": "June 2015", "end": "December 2017"},
+    {"id": "r4", "title": "Data Analyst", "company": "Fabrikam Foods",
+     "location": "City Name, Country", "start": "September 2012", "end": "May 2015"}
+  ],
+  "leadership_strengths": [
+    "Builds trust in numbers by agreeing definitions with the people who use them",
+    "Stays hands-on in SQL and Power BI while leading at function level",
+    "Turns loose business questions into clear analysis plans and decisions",
+    "Coaches analysts to present findings in the language of the business",
+    "Explains numbers plainly to people who do not work with data"
+  ],
+  "certifications": [
+    "Power BI Data Analyst Associate",
+    "Agile Project Management Foundation",
+    "Data Analytics Professional Certificate"
+  ],
+  "education": [
+    {"degree": "MSc Business Analytics, Example University", "years": "2011 - 2012"},
+    {"degree": "BSc Economics, Example University", "years": "2008 - 2011"}
+  ],
+  "skills": [
+    {"label": "Data and BI", "items": "SQL, Power BI, DAX, Python, Excel"},
+    {"label": "Methods", "items": "Forecasting, Segmentation, A/B testing, Pricing analysis"},
+    {"label": "Ways of working", "items": "Scrum, Kanban, Jira"}
+  ],
+  "languages": "English (Native), Spanish (Intermediate)",
+  "availability_note": "Available to start with three months' notice. Full right to work in Country.",
+  "checks": {
+    "spelling_default": "US",
+    "internal_terms": {"Project Atlas": "customer data platform"}
+  }
+}

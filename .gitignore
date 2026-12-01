@@ -1,0 +1,10 @@
+# Everything personal lives here. Never commit it.
+my/
+
+# System and editor files
+.DS_Store
+__pycache__/
+*.pyc
+~$*
+.~lock.*
+*.tmp

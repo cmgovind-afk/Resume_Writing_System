@@ -1,0 +1,51 @@
+{
+  "company": "Tailspin Outdoor",
+  "jd_title": "Director of Analytics and Insights",
+  "jd_file": "job_ad_us.txt",
+  "spelling": "US",
+  "must_haves": ["customer segmentation", "forecasting", "Power BI", "pricing"],
+  "pitch": {
+    "text": "Senior Data and Analytics Leader with 14+ years turning retail, insurance and food manufacturing data into commercial decisions. Retail analytics and team leadership for 8+ years, with hands-on SQL and Power BI throughout. Owned the analytics and insights function for a 1,200-store retailer and set its two-year roadmap with the finance director. Delivered pricing, forecasting and customer segmentation products that store, trading and finance leaders used every week. Worked across two countries and three industries, always close to the people who used the numbers.",
+    "evidence": ["TENURE-RETAIL", "SCALE-1200", "DOMAINS"]
+  },
+  "motivation": {
+    "text": "Tailspin Outdoor is moving its stores and online shop onto one view of the customer, which makes analytics a shared language. I would start by learning how your buyers and store teams use numbers today. I built customer segmentation for 2.1 million loyalty members at Northwind and the offers it grounded added $9M in sales. I also launched a generative AI assistant that 1,500 colleagues used to answer sales questions from certified data. I hold that a number earns trust when its users helped define it, so I agreed every KPI with finance before launch. Here I would bring that same habit to your merchandising and ecommerce teams. My first step would be to sit with store managers and hear which decisions they still make on instinct.",
+    "evidence": ["LOYALTY-9M", "AI-ASSIST", "GOV-KPI"]
+  },
+  "capabilities": [
+    "Analytics strategy and roadmap",
+    "Pricing analytics",
+    "Demand forecasting",
+    "Customer segmentation",
+    "KPI definitions and governance",
+    "Self-service BI adoption",
+    "Generative AI for analytics",
+    "Team leadership and coaching",
+    "SQL and Power BI"
+  ],
+  "bullets": {
+    "r1": [
+      {"text": "Led customer segmentation for 2.1 million loyalty members that grounded a targeted offers program worth $9M in incremental sales.", "evidence": ["LOYALTY-9M"]},
+      {"text": "Designed a markdown pricing model across 1,200 stores that lifted full-price sell-through 4% in its first season.", "evidence": ["PRICING-4PCT"]},
+      {"text": "Redesigned the regional demand forecast by merging three planning sheets into one model and cut monthly preparation from 5 days to 2.", "evidence": ["FORECAST-12"]},
+      {"text": "Launched a self-service sales dashboard for 300 area and store managers and lifted weekly use from 40% to 85% within two quarters.", "evidence": ["DASH-300"]},
+      {"text": "Agreed 40 KPI definitions with finance and supply chain leads and published one metric glossary for the whole business.", "evidence": ["GOV-KPI"]},
+      {"text": "Launched a generative AI assistant that answered sales questions from certified data for 1,500 store and office users.", "evidence": ["AI-ASSIST"]}
+    ],
+    "r2": [
+      {"text": "Introduced a quarterly analytics roadmap across two countries that cut unplanned requests by a third.", "evidence": ["ROADMAP-THIRD"]},
+      {"text": "Rebuilt supplier quote approvals with finance and buying around one pricing rulebook and cut approval time from 6 days to 1.", "evidence": ["QUOTE-6TO1"]},
+      {"text": "Developed a stock availability report for 600 stores that reduced out-of-stock lines 18% within a year.", "evidence": ["STOCK-18"]},
+      {"text": "Migrated 120 Excel reports to a SQL data warehouse with automated refresh and saved 30 analyst hours a week.", "evidence": ["SQL-MIGR"]}
+    ],
+    "r3": [
+      {"text": "Analyzed claims data across 3 call centers and traced a 15% drop in first contact resolution to two handoffs.", "evidence": ["CLAIMS-15"]},
+      {"text": "Built a renewal churn model that flagged at-risk policies and helped retention teams lift renewals 7%.", "evidence": ["CHURN-7"]},
+      {"text": "Trained 25 underwriters to build their own Power BI reports within one quarter.", "evidence": ["UNDERWRITER-TRAINING"]}
+    ],
+    "r4": [
+      {"text": "Built weekly waste reporting for 40 production lines that helped cut product waste 12% in a year.", "evidence": ["WASTE-12"]},
+      {"text": "Designed a supplier scorecard for 150 suppliers that buyers used in every quarterly review.", "evidence": ["SUPPLIER-150"]}
+    ]
+  }
+}
